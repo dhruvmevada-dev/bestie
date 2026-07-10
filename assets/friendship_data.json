@@ -1,0 +1,345 @@
+{
+  "friendship": {
+    "person1": "Dhruv",
+    "person2": "Khushboo",
+    "college": "VGEC",
+    "friendship_start": "2025-08-18",
+    "tagline": "From classmates to Close Friends 💫"
+  },
+
+  "timeline": [
+    {
+      "id": 1,
+      "date": "August 2025",
+      "title": "The Beginning 🌱",
+      "description": "Our chat started on 18th August 2025. Messages and memories end-to-end encrypted, but feelings were never hidden!",
+      "emoji": "🎓",
+      "color": "#FF6B9D"
+    },
+    {
+      "id": 2,
+      "date": "February 2026",
+      "title": "The Research Paper Saga 📄",
+      "description": "Dhruv downloaded 21 research papers just because Khushboo was going to prepare for research. That's pure friendship energy! Also helped craft the perfect reply to Purvi ma'am 😏",
+      "emoji": "📚",
+      "color": "#C084FC"
+    },
+    {
+      "id": 3,
+      "date": "February 2026",
+      "title": "Late Night Pep Talks 🌙",
+      "description": "After the research presentation struggle, Dhruv reminded Khushboo how brilliant she actually is. 'You did so well' – words that mean the world.",
+      "emoji": "🌙",
+      "color": "#60A5FA"
+    },
+    {
+      "id": 4,
+      "date": "March 2026",
+      "title": "The Midnight Philosopher 🤔",
+      "description": "When Khushboo was in low mood, Dhruv showed up – 'I'm more entertaining than those movies, isn't it?' And honestly... probably true 😂",
+      "emoji": "🎭",
+      "color": "#34D399"
+    },
+    {
+      "id": 5,
+      "date": "March 2026",
+      "title": "That Guilty Pizza Moment 🍕",
+      "description": "Dhruv was at a friend's birthday enjoying pizza and felt guilty because Khushboo wasn't there. And Khushboo's reply? 'Aapde pachhi celebrate karishu' 💕",
+      "emoji": "🍕",
+      "color": "#FBBF24"
+    },
+    {
+      "id": 6,
+      "date": "April-May 2026",
+      "title": "Exam Season Survivors ✍️",
+      "description": "Surviving semester together, motivating each other, sending memes in between studies, and somehow making it through the chaos side by side.",
+      "emoji": "✍️",
+      "color": "#F97316"
+    },
+    {
+      "id": 7,
+      "date": "June 2026",
+      "title": "1 AM Conversations 💬",
+      "description": "Till 1 AM, talking about everything and nothing. 'Sui ja' – 'Na, jode j suishu'. This is what true friendship looks like.",
+      "emoji": "⭐",
+      "color": "#EC4899"
+    }
+  ],
+
+  "reasons": [
+    {
+      "id": 1,
+      "reason": "You never judge me",
+      "detail": "I can say the most random, weird, dramatic things and you just… get it. No lectures, no side-eye.",
+      "emoji": "🫂"
+    },
+    {
+      "id": 2,
+      "reason": "You always have a solution",
+      "detail": "Whether it's dealing with Purvi ma'am or life problems — you think it through and find a way.",
+      "emoji": "🧠"
+    },
+    {
+      "id": 3,
+      "reason": "You're honest with me",
+      "detail": "You tell me the truth even when it's not what I want to hear. Like 'Eeww, doesn't suit you these type of language' 😂",
+      "emoji": "💯"
+    },
+    {
+      "id": 4,
+      "reason": "You show up, always",
+      "detail": "Downloaded 21 papers just to support. That's everything.",
+      "emoji": "🛡️"
+    },
+    {
+      "id": 5,
+      "reason": "You make boring things fun",
+      "detail": "Somehow even research paper discussions and exam stress become bearable with your single-single messages 😭",
+      "emoji": "✨"
+    },
+    {
+      "id": 6,
+      "reason": "You care about my health",
+      "detail": "Always asking 'Sui ja', worrying if I'm tired, making sure I eat properly. You're basically a mom 🤭",
+      "emoji": "❤️"
+    },
+    {
+      "id": 7,
+      "reason": "You understand without words",
+      "detail": "When I'm in low mood and say 'nothing', you somehow always know. And you never push too hard.",
+      "emoji": "🌊"
+    },
+    {
+      "id": 8,
+      "reason": "You keep me grounded",
+      "detail": "When I overthink or spiral, your calm 'Chalva do', 'As you wish', 'Barabar' — somehow fixes everything.",
+      "emoji": "🌿"
+    },
+    {
+      "id": 9,
+      "reason": "You're funny without trying",
+      "detail": "This level of self-awareness is actually rare and precious.",
+      "emoji": "😂"
+    },
+    {
+      "id": 10,
+      "reason": "You remember everything",
+      "detail": "You actually remember what I say. That's so rare and it means so much.",
+      "emoji": "🧡"
+    }
+  ],
+
+  "report_card": {
+    "title": "Friendship Report Card 📋",
+    "subtitle": "Academic Year: 2025-2026",
+    "grades": [
+      {
+        "subject": "Being There at 1 AM",
+        "grade": "A+",
+        "marks": "100/100",
+        "remark": "Consistent performer. Shows up even when sleep is clearly the better option."
+      },
+      {
+        "subject": "Sending Single-Single Messages",
+        "grade": "S+",
+        "marks": "∞/100",
+        "remark": "Exceptional. Has mastered the art of saying in 15 messages what could be said in one."
+      },
+      {
+        "subject": "Helping with Excuses for Ma'am",
+        "grade": "A+",
+        "marks": "98/100",
+        "remark": "Creative. Thorough. Slightly suspicious. But effective."
+      },
+      {
+        "subject": "Research Paper Downloading",
+        "grade": "A",
+        "marks": "21/21 papers",
+        "remark": "Downloaded 21 papers without being asked. Needs no motivation when a friend needs support."
+      },
+      {
+        "subject": "Giving Unsolicited Advice",
+        "grade": "B+",
+        "marks": "85/100",
+        "remark": "Good intentions. Execution needs refinement. But the heart is always in the right place."
+      },
+      {
+        "subject": "Feeling Guilty About Pizza",
+        "grade": "A+",
+        "marks": "100/100",
+        "remark": "Could not enjoy pizza without feeling bad. True empathy. 10/10."
+      },
+      {
+        "subject": "Saying Good Night Properly",
+        "grade": "A",
+        "marks": "90/100",
+        "remark": "Always closes the night on a warm note. '🌉' from Khushboo is a certified vibe."
+      },
+      {
+        "subject": "Detecting Mood Changes",
+        "grade": "A+",
+        "marks": "99/100",
+        "remark": "Can detect 'low mood' from a single emoji. This is a superpower."
+      }
+    ],
+    "overall_grade": "A+",
+    "teacher_remark": "Khushboo is that rare friend who makes ordinary days extraordinary. Her sincerity, warmth, and brutally honest affection make her irreplaceable. Dhruv is lucky to have her as a best friend. Strongly recommended for Best Friend of the Year. 🏆",
+    "principal_signature": "Signed by: The Universe 🌌"
+  },
+
+  "memories": [
+    {
+      "id": 1,
+      "title": "The 21 Papers Download",
+      "story": "Without a second thought, Dhruv downloaded 21 research papers just because Khushboo had a presentation with Purvi ma'am. 'You are going so I thought I do as well' — This is the definition of solidarity.",
+      "date": "February 2026",
+      "emoji": "📄",
+      "vibe": "Wholesome"
+    },
+    {
+      "id": 2,
+      "title": "Perfecting the Ma'am Reply",
+      "story": "Spent a solid chunk of the afternoon crafting, editing, re-crafting the perfect message to Purvi ma'am together. 'Is it ok??' 'Yes, it is ok but...' — Pure comedy gold.",
+      "date": "February 2026",
+      "emoji": "✍️",
+      "vibe": "Funny"
+    },
+    {
+      "id": 3,
+      "title": "I'm More Entertaining Than Movies",
+      "story": "Khushboo was watching a movie and fell asleep. Dhruv showed up and casually said 'If I'm not mistaken, I'm more entertaining than those movies, isn't it?' Reader: it was kind of true.",
+      "date": "March 2026",
+      "emoji": "🎬",
+      "vibe": "Iconic"
+    },
+    {
+      "id": 4,
+      "title": "The Pizza Guilt Trip",
+      "story": "Dhruv was at a friend's birthday enjoying pizza and felt GUILTY. Texted Khushboo saying 'Mane toh guilt thay che like mari bday nathi ne hu aaj aatlu enjoy karu chu'. Khushboo's response: 'Aapde pachhi celebrate karishu.'",
+      "date": "March 2026",
+      "emoji": "🍕",
+      "vibe": "Heartwarming"
+    },
+    {
+      "id": 5,
+      "title": "Jode J Suishu",
+      "story": "At 1 AM, Khushboo told Dhruv to sleep. Dhruv refused: 'Jode j suishu'. Khushboo tried logic, tried facts, tried everything. Dhruv held firm. Sometimes stubbornness IS love.",
+      "date": "June 2026",
+      "emoji": "🌙",
+      "vibe": "Sweet"
+    },
+    {
+      "id": 6,
+      "title": "The Tameta Nu Shak Rotli",
+      "story": "When asked what she ate for dinner, Khushboo replied 'Tameta nu shak rotli'. Dhruv's response: 'Wow'. And honestly, same energy. We don't deserve her.",
+      "date": "March 2026",
+      "emoji": "🍅",
+      "vibe": "Relatable"
+    },
+    {
+      "id": 7,
+      "title": "Eeww, Stop Being Formal",
+      "story": "Khushboo said 'Thank you for encouraging me' and Dhruv immediately said 'Eewww. Doesn't suit you these type of language. No need for these formalities.' Only a true best friend talks like this.",
+      "date": "February 2026",
+      "emoji": "🤭",
+      "vibe": "Iconic"
+    }
+  ],
+
+  "certificate": {
+    "title": "Certificate of Extraordinary Friendship",
+    "subtitle": "This is to certify that",
+    "recipient": "Khushboo Mistry",
+    "awarded_by": "Dhruv Mevada",
+    "institution": "VGEC University of Best Friendship",
+    "date": "Best Friend Day, 2026",
+    "achievements": [
+      "🏆 Most Reliable Human Award",
+      "🌙 Night Owl Support System",
+      "🧠 Smartest Problem Solver",
+      "💯 Brutally Honest Advisor",
+      "❤️ Warmest Soul in the Room"
+    ],
+    "body": "This certificate is proudly awarded to Khushboo Mistry for outstanding services to friendship, exceptional talent in saying 'Good Night 🌉' at exactly the right moment, courage under academic pressure, and the extraordinary ability to make every single conversation worth remembering. She is hereby officially recognised as The World's Best Best Friend.",
+    "seal": "🌟"
+  },
+
+  "shayaris": [
+    {
+      "id": 1,
+      "text": "Dost woh nahi jo har waqt saath ho,\nDost woh hai jo har waqt yaad aaye —\nJab pizza khaate waqt guilt aaye 🍕",
+      "type": "funny",
+      "author": "Dhruv ke dil se"
+    },
+    {
+      "id": 2,
+      "text": "Teri har 'Good Night 🌉' pe\nMeri neend chain se aati hai,\nTu ho toh raat bhi\nSubah jaisi lagti hai. 🌙",
+      "type": "sweet",
+      "author": "Dil se"
+    },
+    {
+      "id": 3,
+      "text": "Research papers download kiye 21,\nSirf isliye ki tu akeli na ho —\nYaar! Yahi toh hai dosti,\nKoi baat karo toh khud bhi woh ho. 📚",
+      "type": "funny",
+      "author": "A true story"
+    },
+    {
+      "id": 4,
+      "text": "Tu kehti hai 'Sui ja',\nMain kehta hun 'Na',\nYeh chhoti si zidd mein\nChhupi hai dosto ki duniya. 💫",
+      "type": "sweet",
+      "author": "1 AM, June 2026"
+    },
+    {
+      "id": 5,
+      "text": "Tameta nu shak rotli khaai,\nAur tune bataya itne pyaar se,\nYaar! Is dosti mein hai\nHar cheez mast apne andaaz se. 🍅",
+      "type": "funny",
+      "author": "Dinner Chronicles"
+    },
+    {
+      "id": 6,
+      "text": "Jab mood nahi hota bolne ka,\nTab bhi tu samjh jaati hai —\nBina bole, bina pooche,\nBas saath rehke chain le jaati hai. 🌿",
+      "type": "deep",
+      "author": "Samjhe samjhaaye bina"
+    },
+    {
+      "id": 7,
+      "text": "Tujhe formalities se nafrat hai,\nMujhe yahi pasand hai teri,\n'Eeww, stop it' wali dosti mein\nHai sacchi mohabbat teri. 💞",
+      "type": "sweet",
+      "author": "Anti-formality club"
+    },
+    {
+      "id": 8,
+      "text": "Single single messages bhejta hun,\nTu mana karti hai baar baar,\nPar yaad rakh Khushboo,\nMeri aadat mein hai mera pyaar. 💌",
+      "type": "funny",
+      "author": "Notification overload"
+    }
+  ],
+
+  "quotes": [
+    {
+      "id": 1,
+      "quote": "A good friend knows all your stories. A best friend helped you write them.",
+      "context": "Like our research paper saga 😂"
+    },
+    {
+      "id": 2,
+      "quote": "Friendship is being equally weird together.",
+      "context": "1 AM conversations, no questions asked"
+    },
+    {
+      "id": 3,
+      "quote": "Real friends don't get offended when you insult them. They smile and insult you right back.",
+      "context": "See: every single conversation we've ever had 😏"
+    },
+    {
+      "id": 4,
+      "quote": "In the cookie of life, friends are the chocolate chips.",
+      "context": "You're the extra chips in my cookie, Khushboo 🍪"
+    },
+    {
+      "id": 5,
+      "quote": "A true friend is someone who thinks that you are a good egg even though he knows that you are slightly cracked.",
+      "context": "Dhruv's self-description, verified by Khushboo"
+    }
+  ]
+}
