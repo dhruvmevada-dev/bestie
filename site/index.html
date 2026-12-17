@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="daylight">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Khushboo Mistry — Personal World &amp; Creative Portfolio</title>
+  <meta name="description" content="Khushboo Mistry's personal space &amp; portfolio — research, creative writing, midnight lo-fi, Polaroid memories, and keepsakes." />
+  <link rel="icon" type="image/webp" href="assets/pics/02_emojis_avatars/06_winking_peace.webp" />
+
+  <!-- Google Fonts: Fraunces (Editorial Serif), Plus Jakarta Sans (Clean UI), Caveat (Handwritten) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles/main.css" />
+</head>
+<body>
+  <!-- Ambient Floating Sparkle Canvas -->
+  <canvas id="ambient-canvas" aria-hidden="true"></canvas>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <!-- Sticky Glass Navigation -->
+  <header class="navbar-wrap">
+    <nav class="navbar" aria-label="Primary Navigation">
+      <a href="#hero" class="nav-brand">
+        <img src="assets/pics/02_emojis_avatars/01_sleepy_coffee.webp" alt="Khushboo avatar" class="nav-avatar" />
+        <span class="nav-name">Khushboo<span class="accent-dot">.</span></span>
+      </a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#journal">Journal</a></li>
+        <li><a href="#playlist">Playlist</a></li>
+        <li><a href="#gallery">Memories</a></li>
+        <li><a href="#keepsakes">Keepsakes</a></li>
+        <li><a href="#contact">Say Hi</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button id="theme-toggle" class="theme-pill" type="button" aria-label="Toggle 1 AM Starlight Mode" title="Switch between Daylight Cream & 1 AM Starlight">
+          <span class="theme-icon" id="theme-icon">☀️</span>
+          <span class="theme-label" id="theme-label">Daylight</span>
+        </button>
+        <button id="mobile-menu-btn" class="mobile-menu-btn" type="button" aria-label="Open menu">☰</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 1. HERO SECTION (3D Parallax Stage + Pastel Floral Grid) -->
+    <section id="hero" class="hero-section">
+      <div class="hero-bg-layer" aria-hidden="true">
+        <img src="assets/pics/04_backgrounds/hero_pastel_floral_grid.webp" alt="" class="hero-bg-img" />
+        <div class="hero-bg-overlay"></div>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <div class="hero-badge">
+            <img src="assets/pics/03_doodles_accents/11_sparkles.webp" alt="" class="badge-doodle" />
+            <span>Personal World &amp; Creative Portfolio</span>
+          </div>
+          <h1 class="hero-title">
+            Hey, I’m <span class="highlight-script">Khushboo</span>.<br />
+            Researcher, Dreamer &amp;<br />
+            <em>1 AM Philosopher.</em>
+          </h1>
+          <p class="hero-subtitle" id="hero-subtitle"></p>
+
+          <div class="hero-cta-row">
+            <a href="#portfolio" class="btn btn-primary">Explore My Work ✨</a>
+            <a href="#gallery" class="btn btn-secondary">Personal Scrapbook 📸</a>
+          </div>
+
+          <div class="currently-strip" id="currently-strip" aria-label="Current Status"></div>
+        </div>
+
+        <!-- 3D Interactive Parallax Character Stage -->
+        <div class="hero-stage-wrap reveal">
+          <div class="hero-3d-stage" id="hero-3d-stage">
+            <div class="stage-glow"></div>
+
+            <!-- Floating 3D Doodles -->
+            <img src="assets/pics/03_doodles_accents/01_daisy_bouquet.webp" alt="" class="float-doodle doodle-tl" />
+            <img src="assets/pics/03_doodles_accents/04_crescent_moon.webp" alt="" class="float-doodle doodle-tr" />
+            <img src="assets/pics/03_doodles_accents/05_cream_bow.webp" alt="" class="float-doodle doodle-bl" />
+            <img src="assets/pics/03_doodles_accents/11_sparkles.webp" alt="" class="float-doodle doodle-br" />
+
+            <!-- Main Character Portrait -->
+            <div class="hero-portrait-card">
+              <img
+                id="hero-pose-img"
+                src="assets/pics/01_poses/01_coffee_mug_sweater.webp"
+                alt="Khushboo Mistry illustrated portrait"
+                class="hero-pose-img"
+              />
+              <div class="hero-pose-caption">
+                <span class="handwritten" id="hero-pose-label">Coffee &amp; Cozy Thoughts ☕</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Interactive Pose Switcher -->
+          <div class="pose-switcher" role="group" aria-label="Switch Khushboo's vibe">
+            <button class="pose-chip active" data-pose="assets/pics/01_poses/01_coffee_mug_sweater.webp" data-label="Coffee &amp; Cozy Thoughts ☕">☕ Coffee</button>
+            <button class="pose-chip" data-pose="assets/pics/01_poses/02_waving_floral_dress.webp" data-label="Hey there! Welcome in 🌸">👋 Say Hi</button>
+            <button class="pose-chip" data-pose="assets/pics/01_poses/03_laptop_tea_desk.webp" data-label="Deep in Research Mode 💻">💻 Work</button>
+            <button class="pose-chip" data-pose="assets/pics/01_poses/05_headphones_music.webp" data-label="Midnight Lo-Fi Session 🎧">🎧 Music</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. ABOUT ME (Personal Touch) -->
+    <section id="about" class="section about-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">01 • About Me</span>
+          <h2 class="section-title">A little bit of <em>craft</em>, a lot of <em>heart</em>.</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-visual reveal">
+            <div class="tactile-frame tilt-card">
+              <img src="assets/pics/03_doodles_accents/08_washi_tape.webp" alt="" class="washi-top" />
+              <img src="assets/pics/01_poses/02_waving_floral_dress.webp" alt="Khushboo waving in floral dress" class="about-pose-img" />
+              <img src="assets/pics/03_doodles_accents/03_potted_plant.webp" alt="" class="about-plant-doodle" />
+              <p class="handwritten frame-note">VGEC • Gujarat • Tea &amp; Truths</p>
+            </div>
+          </div>
+
+          <div class="about-content reveal">
+            <div id="about-bio" class="bio-paragraphs"></div>
+            <div id="about-traits" class="traits-grid"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. PORTFOLIO & WORK -->
+    <section id="portfolio" class="section portfolio-section">
+      <div class="container">
+        <div class="portfolio-hero-banner reveal">
+          <div class="portfolio-banner-text">
+            <span class="section-kicker">02 • Portfolio &amp; Work</span>
+            <h2 class="section-title">Research, Systems &amp; <em>Thoughtful Craft</em>.</h2>
+            <p class="section-lead">From synthesizing 21 research papers to designing calm, human-centered digital experiences.</p>
+            <div class="filter-bar" id="portfolio-filters" role="tablist"></div>
+          </div>
+          <div class="portfolio-banner-art">
+            <img src="assets/pics/01_poses/03_laptop_tea_desk.webp" alt="Khushboo working at desk with laptop and tea" class="portfolio-desk-img" />
+          </div>
+        </div>
+
+        <div class="portfolio-grid" id="portfolio-grid"></div>
+
+        <!-- Skills & Toolbox -->
+        <div class="skills-panel reveal">
+          <div class="skills-header">
+            <h3>Core Strengths &amp; Craft</h3>
+            <img src="assets/pics/03_doodles_accents/06_tote_bag.webp" alt="" class="skills-doodle" />
+          </div>
+          <div class="skills-bars" id="skills-bars"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. JOURNAL & SHAYARI -->
+    <section id="journal" class="section journal-section">
+      <div class="container">
+        <div class="journal-layout">
+          <div class="journal-sidebar reveal">
+            <span class="section-kicker">03 • Journal &amp; Notes</span>
+            <h2 class="section-title">1 AM Thoughts &amp; <em>Shayari</em>.</h2>
+            <p class="section-lead">Little verses, late-night reflections, and inside jokes scribbled in the margins.</p>
+            <div class="journal-art-wrap">
+              <img src="assets/pics/01_poses/04_journaling_notebook.webp" alt="Khushboo journaling in notebook" class="journal-pose-img" />
+              <img src="assets/pics/03_doodles_accents/12_open_journal_pen.webp" alt="" class="journal-pen-doodle" />
+            </div>
+            <div class="filter-bar" id="journal-filters">
+              <button class="filter-chip active" data-jfilter="all">All Notes</button>
+              <button class="filter-chip" data-jfilter="sweet">💞 Sweet</button>
+              <button class="filter-chip" data-jfilter="funny">😂 Funny</button>
+              <button class="filter-chip" data-jfilter="deep">🌿 Deep</button>
+            </div>
+          </div>
+
+          <div class="journal-cards-grid" id="journal-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. PLAYLIST & MIDNIGHT LO-FI PLAYER -->
+    <section id="playlist" class="section playlist-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">04 • Soundtrack</span>
+          <h2 class="section-title">Headphones On, <em>World Off</em>.</h2>
+        </div>
+
+        <div class="music-studio reveal">
+          <div class="music-art-col">
+            <div class="vinyl-stage">
+              <div class="vinyl-disc" id="vinyl-disc">
+                <div class="vinyl-label">
+                  <img src="assets/pics/02_emojis_avatars/01_sleepy_coffee.webp" alt="Album art" />
+                </div>
+              </div>
+              <img src="assets/pics/01_poses/05_headphones_music.webp" alt="Khushboo listening to music with headphones" class="music-pose-img" />
+            </div>
+          </div>
+
+          <div class="music-player-col">
+            <div class="now-playing-card">
+              <div class="np-top">
+                <span class="np-badge" id="np-mood">Cozy &amp; Reflective</span>
+                <div class="equalizer" id="equalizer" aria-hidden="true">
+                  <span></span><span></span><span></span><span></span><span></span>
+                </div>
+              </div>
+              <h3 id="np-title">1 AM Conversations</h3>
+              <p id="np-artist" class="np-artist">Midnight Lo-Fi • Warm Rhodes</p>
+              <div class="np-controls">
+                <button id="prev-track" class="ctrl-btn" type="button" aria-label="Previous track">⏮</button>
+                <button id="play-toggle" class="play-btn" type="button" aria-label="Play ambient track">▶ Play Vibe</button>
+                <button id="next-track" class="ctrl-btn" type="button" aria-label="Next track">⏭</button>
+              </div>
+              <p class="audio-hint">✨ Generates gentle ambient Rhodes chimes right in your browser.</p>
+            </div>
+
+            <div class="track-list" id="track-list"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. POLAROID GALLERY & MEMORIES (3D Flip Cards) -->
+    <section id="gallery" class="section gallery-section">
+      <div class="container">
+        <div class="gallery-header reveal">
+          <div>
+            <span class="section-kicker">05 • Polaroid Wall</span>
+            <h2 class="section-title">Captured <em>Moments</em>.</h2>
+            <p class="section-lead">Click any Polaroid to flip it over and read the story behind the snapshot.</p>
+          </div>
+          <img src="assets/pics/01_poses/06_vintage_camera.webp" alt="Khushboo holding vintage camera" class="camera-pose-img" />
+        </div>
+
+        <div class="polaroid-grid" id="polaroid-grid"></div>
+      </div>
+    </section>
+
+    <!-- 7. KEEPSAKES & APPRECIATION SHELF -->
+    <section id="keepsakes" class="section keepsakes-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">06 • Keepsakes &amp; Inner Circle</span>
+          <h2 class="section-title">The <em>Appreciation</em> Shelf.</h2>
+          <p class="section-lead">A special shelf of memories, awards, and notes from Dhruv &amp; friends.</p>
+        </div>
+
+        <div class="keepsake-tabs reveal" role="tablist">
+          <button class="ks-tab active" data-kstab="certificate">🏆 Gold Certificate</button>
+          <button class="ks-tab" data-kstab="report-card">📋 Report Card</button>
+          <button class="ks-tab" data-kstab="reasons">💛 6 Reasons Why</button>
+        </div>
+
+        <div class="keepsake-stage reveal" id="keepsake-stage"></div>
+      </div>
+    </section>
+
+    <!-- 8. STICKER REACTIONS & SAY HI -->
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <div class="contact-card reveal">
+          <div class="contact-left">
+            <span class="section-kicker">07 • Reactions &amp; Guestbook</span>
+            <h2 class="section-title">Send a <em>Vibe</em> or a Note.</h2>
+            <p class="section-lead">Tap a sticker to react, or leave a quick note in the guestbook!</p>
+
+            <div class="sticker-grid" id="sticker-grid"></div>
+
+            <form id="guestbook-form" class="guestbook-form">
+              <div class="form-row">
+                <input type="text" id="gb-name" placeholder="Your name (e.g. Dhruv)" required maxlength="40" />
+              </div>
+              <div class="form-row">
+                <textarea id="gb-msg" rows="3" placeholder="Write something sweet, funny, or 1 AM-worthy..." required maxlength="240"></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary">Pin Note to Board 💌</button>
+            </form>
+
+            <div class="guestbook-notes" id="guestbook-notes"></div>
+          </div>
+
+          <div class="contact-right">
+            <div class="heart-pose-wrap">
+              <img src="assets/pics/03_doodles_accents/07_heart_envelope.webp" alt="" class="envelope-doodle" />
+              <img src="assets/pics/01_poses/07_hand_heart_lavender.webp" alt="Khushboo making a heart with hands in lavender sweater" class="heart-pose-img" />
+              <p class="handwritten heart-caption">No formalities, just warmth 💞</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-doodles">
+        <img src="assets/pics/03_doodles_accents/01_daisy_bouquet.webp" alt="" />
+        <img src="assets/pics/03_doodles_accents/05_cream_bow.webp" alt="" />
+        <img src="assets/pics/03_doodles_accents/04_crescent_moon.webp" alt="" />
+      </div>
+      <p class="footer-title">Crafted with warmth for <strong>Khushboo Mistry</strong> ✨</p>
+      <p class="footer-sub">VGEC • Personal World &amp; Portfolio • 2026</p>
+    </div>
+  </footer>
+
+  <!-- Portfolio Case Study Modal -->
+  <div id="project-modal" class="modal-backdrop" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button id="modal-close" class="modal-close" type="button" aria-label="Close modal">✕</button>
+      <span id="modal-badge" class="modal-badge"></span>
+      <h3 id="modal-title"></h3>
+      <p id="modal-details" class="modal-details"></p>
+      <div id="modal-tags" class="modal-tags"></div>
+    </div>
+  </div>
+
+  <script type="module" src="scripts/app.js"></script>
+</body>
+</html>
